@@ -73,6 +73,10 @@ def summarise_event(ev):
     outcomes = []
     for label, side in (("Home", home), ("Draw", "Draw"), ("Away", away)):
         books = prices[side]
+        # Drop stale/suspended quotes (e.g. 1.04 when everyone else says 3.00).
+        if len(books) >= 3:
+            mid = statistics.median(books.values())
+            books = {t: p for t, p in books.items() if p >= mid * 0.6}
         vals = list(books.values())
         named = {t: p for t, p in books.items()}
         outcomes.append({
@@ -116,7 +120,23 @@ def parse_table(league_json):
             for v in node:
                 walk(v)
 
+    xg_rows = []
+
+    def walk_xg(node):
+        # FotMob's table also carries an "xg" view with xg / xgConceded per team.
+        if isinstance(node, dict):
+            if isinstance(node.get("xg"), list) and node["xg"] and isinstance(node["xg"][0], dict) \
+                    and "xgConceded" in node["xg"][0]:
+                xg_rows.extend(node["xg"])
+                return
+            for v in node.values():
+                walk_xg(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk_xg(v)
+
     walk(league_json.get("table", league_json))
+    walk_xg(league_json.get("table", league_json))
     table = {}
     for row in rows:
         try:
@@ -127,7 +147,8 @@ def parse_table(league_json):
             "pos": row.get("idx"), "played": row.get("played"), "pts": row.get("pts"),
             "gf": gf, "ga": ga,
         }
-    return table
+    table_xg = {r.get("name"): (r.get("xg"), r.get("xgConceded")) for r in xg_rows}
+    return table, table_xg
 
 
 def parse_xg(league_json):
@@ -147,9 +168,47 @@ def parse_xg(league_json):
     return stats
 
 
+FOTMOB_URLS = [
+    "https://www.fotmob.com/api/data/leagues",
+    "https://www.fotmob.com/api/leagues",
+]
+
+
 def fetch_fotmob(league_id):
-    league_json = get_json("https://www.fotmob.com/api/leagues", id=league_id, ccode3="GBR")
-    return parse_table(league_json), parse_xg(league_json)
+    errors = []
+    for url in FOTMOB_URLS:
+        try:
+            league_json = get_json(url, id=league_id, ccode3="GBR")
+        except Exception as exc:
+            errors.append(f"{url}: {exc}")
+            continue
+        table, table_xg = parse_table(league_json)
+        try:
+            xg_stats = parse_xg(league_json)
+        except Exception as exc:
+            errors.append(f"stats lists: {exc}")
+            xg_stats = {}
+        if table_xg and any(v[0] is not None for v in table_xg.values()):
+            xg_stats.setdefault("table expected goals", {t: v[0] for t, v in table_xg.items()})
+            xg_stats.setdefault("table xg conceded", {t: v[1] for t, v in table_xg.items()})
+        return table, xg_stats, errors
+    raise RuntimeError(" | ".join(errors))
+
+
+def fetch_understat_epl():
+    """Premier League only. Season xG/xGA summed from Understat's team match history."""
+    season = NOW.year if NOW.month >= 7 else NOW.year - 1
+    html = requests.get(f"https://understat.com/league/EPL/{season}", headers=HEADERS, timeout=30).text
+    marker = "teamsData = JSON.parse('"
+    start = html.index(marker) + len(marker)
+    raw = html[start:html.index("')", start)]
+    data = json.loads(raw.encode().decode("unicode_escape"))
+    xg, xga = {}, {}
+    for team in data.values():
+        hist = team.get("history", [])
+        xg[team["title"]] = round(sum(float(h["xG"]) for h in hist), 1)
+        xga[team["title"]] = round(sum(float(h["xGA"]) for h in hist), 1)
+    return xg, xga
 
 
 def pick_stat(xg_stats, *needles, exclude=()):
@@ -183,12 +242,24 @@ def main():
             except Exception as exc:
                 league["notes"].append(f"Odds pull failed: {exc}")
 
+        table, xg, xga = {}, {}, {}
         try:
-            table, xg_stats = fetch_fotmob(fotmob_id)
+            table, xg_stats, errs = fetch_fotmob(fotmob_id)
             xg = pick_stat(xg_stats, "expected", exclude=("conceded", "against", "difference"))
             xga = pick_stat(xg_stats, "conceded") or pick_stat(xg_stats, "against")
-            if not xg_stats:
-                league["notes"].append("FotMob has no xG coverage for this league: ask for a footystats screenshot of it.")
+        except Exception as exc:
+            league["notes"].append(f"FotMob pull failed ({str(exc)[:300]}).")
+        if label == "Premier League" and not xg:
+            try:
+                xg, xga = fetch_understat_epl()
+                league["notes"].append("xG/xGA from Understat (FotMob unavailable).")
+            except Exception as exc:
+                league["notes"].append(f"Understat pull failed ({str(exc)[:200]}).")
+        if not table and (xg or xga):
+            table = {t: {"pos": None, "played": None, "pts": None, "gf": None, "ga": None} for t in xg}
+        if not xg:
+            league["notes"].append("No xG for this league: ask Daniel for a footystats screenshot of it.")
+        try:
             for team, row in sorted(table.items(), key=lambda kv: kv[1]["pos"] or 99):
                 xg_val, xga_val = xg.get(team), xga.get(team)
                 row = dict(row, team=team, xg=xg_val, xga=xga_val)
@@ -198,9 +269,9 @@ def main():
                     row["ga_minus_xga"] = round(row["ga"] - xga_val, 1)
                 league["table"].append(row)
             if not table:
-                league["notes"].append("FotMob returned no league table.")
+                league["notes"].append("No league table pulled.")
         except Exception as exc:
-            league["notes"].append(f"FotMob pull failed ({exc}): ask for a footystats screenshot of this league.")
+            league["notes"].append(f"Table build failed ({exc}).")
 
         out["leagues"].append(league)
 
