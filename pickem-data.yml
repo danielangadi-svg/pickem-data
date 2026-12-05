@@ -1,0 +1,31 @@
+name: Pick'em data
+
+on:
+  schedule:
+    - cron: "0 18 * * 4"   # Thursday 18:00 UTC, before the 8pm UK research run
+    - cron: "0 6 * * 2"    # Tuesday 06:00 UTC, before the midweek run
+  workflow_dispatch: {}    # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Pull odds and xG
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python fetch_pickem_data.py
+      - name: Save the file
+        run: |
+          git config user.name "pickem-bot"
+          git config user.email "pickem-bot@users.noreply.github.com"
+          git add data/
+          git commit -m "Pick'em data $(date -u +%Y-%m-%dT%H:%MZ)" || echo "No changes"
+          git push
