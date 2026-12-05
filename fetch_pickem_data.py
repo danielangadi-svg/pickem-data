@@ -198,17 +198,47 @@ def fetch_fotmob(league_id):
 def fetch_understat_epl():
     """Premier League only. Season xG/xGA summed from Understat's team match history."""
     season = NOW.year if NOW.month >= 7 else NOW.year - 1
-    html = requests.get(f"https://understat.com/league/EPL/{season}", headers=HEADERS, timeout=30).text
-    marker = "teamsData = JSON.parse('"
-    start = html.index(marker) + len(marker)
-    raw = html[start:html.index("')", start)]
-    data = json.loads(raw.encode().decode("unicode_escape"))
-    xg, xga = {}, {}
+    data, errors = None, []
+    # Newer site: data comes from a JSON endpoint the page calls.
+    try:
+        r = requests.get(
+            f"https://understat.com/getLeagueData/EPL/{season}",
+            headers=dict(HEADERS, **{"X-Requested-With": "XMLHttpRequest",
+                                     "Referer": f"https://understat.com/league/EPL/{season}"}),
+            timeout=30,
+        )
+        r.raise_for_status()
+        data = r.json().get("teams")
+    except Exception as exc:
+        errors.append(f"getLeagueData: {exc}")
+    # Older site: data embedded in the page.
+    if not data:
+        try:
+            html = requests.get(f"https://understat.com/league/EPL/{season}", headers=HEADERS, timeout=30).text
+            marker = "teamsData = JSON.parse('"
+            start = html.index(marker) + len(marker)
+            raw = html[start:html.index("')", start)]
+            data = json.loads(raw.encode().decode("unicode_escape"))
+        except Exception as exc:
+            errors.append(f"page: {exc}")
+    if not data:
+        raise RuntimeError(" | ".join(errors))
+    xg, xga, table = {}, {}, {}
     for team in data.values():
         hist = team.get("history", [])
-        xg[team["title"]] = round(sum(float(h["xG"]) for h in hist), 1)
-        xga[team["title"]] = round(sum(float(h["xGA"]) for h in hist), 1)
-    return xg, xga
+        name = team["title"]
+        xg[name] = round(sum(float(h["xG"]) for h in hist), 1)
+        xga[name] = round(sum(float(h["xGA"]) for h in hist), 1)
+        table[name] = {
+            "pos": None, "played": len(hist),
+            "pts": sum(int(h.get("pts", 0)) for h in hist),
+            "gf": sum(int(h.get("scored", 0)) for h in hist),
+            "ga": sum(int(h.get("missed", 0)) for h in hist),
+        }
+    ranked = sorted(table, key=lambda t: (-table[t]["pts"], -(table[t]["gf"] - table[t]["ga"]), -table[t]["gf"]))
+    for i, t in enumerate(ranked, 1):
+        table[t]["pos"] = i
+    return xg, xga, table
 
 
 def pick_stat(xg_stats, *needles, exclude=()):
@@ -243,22 +273,14 @@ def main():
                 league["notes"].append(f"Odds pull failed: {exc}")
 
         table, xg, xga = {}, {}, {}
-        try:
-            table, xg_stats, errs = fetch_fotmob(fotmob_id)
-            xg = pick_stat(xg_stats, "expected", exclude=("conceded", "against", "difference"))
-            xga = pick_stat(xg_stats, "conceded") or pick_stat(xg_stats, "against")
-        except Exception as exc:
-            league["notes"].append(f"FotMob pull failed ({str(exc)[:300]}).")
-        if label == "Premier League" and not xg:
+        if label == "Premier League":
             try:
-                xg, xga = fetch_understat_epl()
-                league["notes"].append("xG/xGA from Understat (FotMob unavailable).")
+                xg, xga, table = fetch_understat_epl()
+                league["notes"].append("Table and xG/xGA from Understat (season totals).")
             except Exception as exc:
                 league["notes"].append(f"Understat pull failed ({str(exc)[:200]}).")
-        if not table and (xg or xga):
-            table = {t: {"pos": None, "played": None, "pts": None, "gf": None, "ga": None} for t in xg}
         if not xg:
-            league["notes"].append("No xG for this league: ask Daniel for a footystats screenshot of it.")
+            league["notes"].append("No automatic xG for this league: ask Daniel for a footystats screenshot of it, and get the table from web search.")
         try:
             for team, row in sorted(table.items(), key=lambda kv: kv[1]["pos"] or 99):
                 xg_val, xga_val = xg.get(team), xga.get(team)
@@ -294,7 +316,7 @@ def render_md(out):
     pulled = datetime.fromisoformat(out["pulled_utc"]).astimezone(UK)
     lines = [f"# Pick'em data pulled {pulled:%a %d %b %Y %H:%M} UK time", ""]
     lines.append("Odds: The Odds API, UK bookmakers, decimal, match result. "
-                 "Kick-offs are confirmed UK times. xG/xGA: FotMob season totals. "
+                 "Kick-offs are confirmed UK times. xG/xGA: Understat season totals (Premier League only). "
                  "GF-xG > 0 = finishing above process; GA-xGA < 0 = conceding less than process.")
     for p in out["problems"]:
         lines.append(f"**PROBLEM:** {p}")
@@ -340,4 +362,4 @@ def render_md(out):
 
 if __name__ == "__main__":
     main()
-    sys.exit(0)
+    sys.exit(0
