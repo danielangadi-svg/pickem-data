@@ -1,5 +1,5 @@
 {
- "pulled_utc": "2026-12-05T09:43:07.825360+00:00",
+ "pulled_utc": "2026-12-05T10:05:36.500686+00:00",
  "leagues": [
   {
    "league": "Premier League",
@@ -16,12 +16,12 @@
        "team": "Chelsea",
        "median": 3.3,
        "min": 2.8,
-       "max": 3.55,
+       "max": 3.6,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 3.3,
         "Casumo": 3.3,
-        "Matchbook": 3.55,
+        "Matchbook": 3.6,
         "Smarkets": 3.55,
         "888sport": 3.3,
         "LeoVegas": 3.2,
@@ -29,13 +29,13 @@
         "Betway": 3.3,
         "Betano (UK)": 2.8,
         "Bet Victor": 2.8,
-        "BoyleSports": 3.4,
+        "BoyleSports": 3.3,
         "Coral": 3.25,
-        "Unibet (UK)": 3.4,
+        "Unibet (UK)": 3.25,
         "Grosvenor": 3.35,
         "LiveScore Bet": 3.35,
         "Virgin Bet": 3.3,
-        "Paddy Power": 3.3,
+        "Paddy Power": 3.4,
         "Sky Bet": 3.3,
         "Betfair": 3.55,
         "Betfair Sportsbook": 3.4
@@ -44,20 +44,20 @@
       {
        "outcome": "Draw",
        "team": "Draw",
-       "median": 3.8,
+       "median": 3.75,
        "min": 3.6,
-       "max": 3.95,
+       "max": 3.9,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 3.75,
         "Casumo": 3.6,
-        "Matchbook": 3.95,
-        "Smarkets": 3.95,
+        "Matchbook": 3.85,
+        "Smarkets": 3.85,
         "888sport": 3.6,
         "LeoVegas": 3.75,
         "Ladbrokes": 3.7,
-        "Betway": 3.8,
-        "Betano (UK)": 3.9,
+        "Betway": 3.6,
+        "Betano (UK)": 3.8,
         "Bet Victor": 3.8,
         "BoyleSports": 3.75,
         "Coral": 3.75,
@@ -65,10 +65,10 @@
         "Grosvenor": 3.85,
         "LiveScore Bet": 3.8,
         "Virgin Bet": 3.75,
-        "Paddy Power": 3.7,
+        "Paddy Power": 3.6,
         "Sky Bet": 3.8,
-        "Betfair": 3.95,
-        "Betfair Sportsbook": 3.8
+        "Betfair": 3.85,
+        "Betfair Sportsbook": 3.7
        }
       },
       {
@@ -82,7 +82,7 @@
         "Betfred (UK)": 2.05,
         "Casumo": 2.05,
         "Matchbook": 2.14,
-        "Smarkets": 2.12,
+        "Smarkets": 2.14,
         "888sport": 2.0,
         "LeoVegas": 2.02,
         "Ladbrokes": 2.05,
@@ -91,13 +91,13 @@
         "Bet Victor": 1.9,
         "BoyleSports": 2.05,
         "Coral": 2.05,
-        "Unibet (UK)": 2.05,
+        "Unibet (UK)": 2.1,
         "Grosvenor": 2.0,
         "LiveScore Bet": 2.0,
         "Virgin Bet": 1.98,
         "Paddy Power": 2.0,
         "Sky Bet": 2.0,
-        "Betfair": 2.12,
+        "Betfair": 2.14,
         "Betfair Sportsbook": 2.05
        }
       }
@@ -113,19 +113,19 @@
       {
        "outcome": "Home",
        "team": "Aston Villa",
-       "median": 1.67,
+       "median": 1.65,
        "min": 1.57,
-       "max": 1.72,
+       "max": 1.71,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 1.67,
         "Casumo": 1.67,
-        "Matchbook": 1.72,
-        "Smarkets": 1.71,
+        "Matchbook": 1.71,
+        "Smarkets": 1.7,
         "888sport": 1.67,
-        "LeoVegas": 1.67,
+        "LeoVegas": 1.64,
         "Ladbrokes": 1.61,
-        "Betway": 1.67,
+        "Betway": 1.65,
         "Betano (UK)": 1.57,
         "Bet Victor": 1.57,
         "BoyleSports": 1.67,
@@ -136,24 +136,24 @@
         "Grosvenor": 1.65,
         "Paddy Power": 1.65,
         "Sky Bet": 1.65,
-        "Betfair": 1.72,
+        "Betfair": 1.71,
         "Betfair Sportsbook": 1.67
        }
       },
       {
        "outcome": "Draw",
        "team": "Draw",
-       "median": 4.05,
+       "median": 4.1,
        "min": 3.8,
-       "max": 4.25,
+       "max": 4.3,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 4.2,
         "Casumo": 4.0,
-        "Matchbook": 4.2,
-        "Smarkets": 4.2,
+        "Matchbook": 4.3,
+        "Smarkets": 4.3,
         "888sport": 3.8,
-        "LeoVegas": 4.0,
+        "LeoVegas": 4.1,
         "Ladbrokes": 4.2,
         "Betway": 4.0,
         "Betano (UK)": 4.0,
@@ -166,7 +166,7 @@
         "Grosvenor": 4.1,
         "Paddy Power": 4.0,
         "Sky Bet": 4.2,
-        "Betfair": 4.2,
+        "Betfair": 4.3,
         "Betfair Sportsbook": 4.1
        }
       },
@@ -183,10 +183,10 @@
         "Matchbook": 5.3,
         "Smarkets": 5.3,
         "888sport": 4.6,
-        "LeoVegas": 4.5,
+        "LeoVegas": 4.6,
         "Ladbrokes": 4.8,
         "Betway": 4.75,
-        "Betano (UK)": 4.0,
+        "Betano (UK)": 4.1,
         "Bet Victor": 4.0,
         "BoyleSports": 4.75,
         "Coral": 4.8,
@@ -214,7 +214,7 @@
        "team": "Bournemouth",
        "median": 1.36,
        "min": 1.3,
-       "max": 1.39,
+       "max": 1.4,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 1.36,
@@ -222,14 +222,14 @@
         "Matchbook": 1.39,
         "Smarkets": 1.39,
         "888sport": 1.36,
-        "LeoVegas": 1.33,
+        "LeoVegas": 1.35,
         "Ladbrokes": 1.36,
         "Betway": 1.35,
         "Betano (UK)": 1.3,
         "Bet Victor": 1.3,
         "BoyleSports": 1.33,
         "Coral": 1.36,
-        "Unibet (UK)": 1.37,
+        "Unibet (UK)": 1.4,
         "Virgin Bet": 1.36,
         "Grosvenor": 1.35,
         "LiveScore Bet": 1.37,
@@ -259,7 +259,7 @@
         "Bet Victor": 4.8,
         "BoyleSports": 4.75,
         "Coral": 5.25,
-        "Unibet (UK)": 5.25,
+        "Unibet (UK)": 5.0,
         "Virgin Bet": 4.9,
         "Grosvenor": 5.2,
         "LiveScore Bet": 5.0,
@@ -274,13 +274,13 @@
        "team": "Hull City",
        "median": 8.0,
        "min": 7.0,
-       "max": 9.8,
+       "max": 9.6,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 8.0,
-        "Casumo": 8.0,
-        "Matchbook": 9.8,
-        "Smarkets": 9.8,
+        "Casumo": 7.5,
+        "Matchbook": 9.6,
+        "Smarkets": 9.6,
         "888sport": 8.0,
         "LeoVegas": 8.0,
         "Ladbrokes": 7.5,
@@ -289,13 +289,13 @@
         "Bet Victor": 7.0,
         "BoyleSports": 9.0,
         "Coral": 8.0,
-        "Unibet (UK)": 8.5,
+        "Unibet (UK)": 8.0,
         "Virgin Bet": 7.5,
         "Grosvenor": 8.0,
         "LiveScore Bet": 7.5,
         "Paddy Power": 8.5,
         "Sky Bet": 8.5,
-        "Betfair": 9.8,
+        "Betfair": 9.6,
         "Betfair Sportsbook": 9.0
        }
       }
@@ -311,30 +311,30 @@
       {
        "outcome": "Home",
        "team": "Manchester United",
-       "median": 1.54,
+       "median": 1.55,
        "min": 1.47,
-       "max": 1.6,
+       "max": 1.61,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 1.53,
         "Casumo": 1.57,
-        "Matchbook": 1.6,
-        "Smarkets": 1.6,
-        "888sport": 1.53,
+        "Matchbook": 1.61,
+        "Smarkets": 1.61,
+        "888sport": 1.57,
         "LeoVegas": 1.53,
         "Ladbrokes": 1.55,
-        "Betway": 1.55,
+        "Betway": 1.57,
         "Betano (UK)": 1.47,
         "Bet Victor": 1.47,
         "BoyleSports": 1.55,
         "Coral": 1.55,
-        "Unibet (UK)": 1.58,
+        "Unibet (UK)": 1.6,
         "Paddy Power": 1.53,
         "LiveScore Bet": 1.54,
         "Virgin Bet": 1.52,
         "Grosvenor": 1.51,
         "Sky Bet": 1.5,
-        "Betfair": 1.6,
+        "Betfair": 1.61,
         "Betfair Sportsbook": 1.55
        }
       },
@@ -350,15 +350,15 @@
         "Casumo": 4.5,
         "Matchbook": 4.8,
         "Smarkets": 4.7,
-        "888sport": 4.4,
-        "LeoVegas": 4.6,
+        "888sport": 4.33,
+        "LeoVegas": 4.5,
         "Ladbrokes": 4.6,
         "Betway": 4.5,
         "Betano (UK)": 4.4,
         "Bet Victor": 4.4,
         "BoyleSports": 4.5,
         "Coral": 4.8,
-        "Unibet (UK)": 4.75,
+        "Unibet (UK)": 4.5,
         "Paddy Power": 4.33,
         "LiveScore Bet": 4.4,
         "Virgin Bet": 4.35,
@@ -372,29 +372,29 @@
        "outcome": "Away",
        "team": "Coventry City",
        "median": 5.0,
-       "min": 4.4,
-       "max": 5.9,
+       "min": 4.33,
+       "max": 5.8,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 5.5,
         "Casumo": 5.0,
         "Matchbook": 5.7,
-        "Smarkets": 5.9,
-        "888sport": 5.0,
+        "Smarkets": 5.8,
+        "888sport": 4.8,
         "LeoVegas": 5.0,
         "Ladbrokes": 5.0,
         "Betway": 5.0,
-        "Betano (UK)": 4.4,
-        "Bet Victor": 4.4,
+        "Betano (UK)": 4.33,
+        "Bet Victor": 4.33,
         "BoyleSports": 5.0,
         "Coral": 5.0,
-        "Unibet (UK)": 5.25,
+        "Unibet (UK)": 5.0,
         "Paddy Power": 5.0,
         "LiveScore Bet": 5.5,
         "Virgin Bet": 5.4,
         "Grosvenor": 5.6,
         "Sky Bet": 5.0,
-        "Betfair": 5.8,
+        "Betfair": 5.7,
         "Betfair Sportsbook": 5.5
        }
       }
@@ -440,7 +440,7 @@
       {
        "outcome": "Draw",
        "team": "Draw",
-       "median": 4.65,
+       "median": 4.67,
        "min": 4.4,
        "max": 5.0,
        "n_books": 20,
@@ -450,7 +450,7 @@
         "Matchbook": 5.0,
         "Smarkets": 4.9,
         "888sport": 4.4,
-        "LeoVegas": 4.7,
+        "LeoVegas": 4.75,
         "Ladbrokes": 4.8,
         "Betway": 4.75,
         "Betano (UK)": 4.5,
@@ -515,18 +515,18 @@
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 3.1,
-        "Casumo": 3.0,
+        "Casumo": 3.1,
         "Matchbook": 3.3,
         "Smarkets": 3.3,
         "888sport": 3.1,
-        "LeoVegas": 3.05,
+        "LeoVegas": 3.1,
         "Ladbrokes": 3.0,
-        "Betway": 3.1,
+        "Betway": 3.2,
         "Betano (UK)": 2.8,
         "Bet Victor": 2.8,
         "BoyleSports": 3.25,
         "Coral": 3.0,
-        "Unibet (UK)": 3.1,
+        "Unibet (UK)": 3.25,
         "Grosvenor": 2.95,
         "LiveScore Bet": 2.95,
         "Virgin Bet": 2.9,
@@ -545,15 +545,15 @@
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 3.4,
-        "Casumo": 3.3,
+        "Casumo": 3.2,
         "Matchbook": 3.5,
         "Smarkets": 3.5,
         "888sport": 3.2,
-        "LeoVegas": 3.25,
+        "LeoVegas": 3.3,
         "Ladbrokes": 3.4,
         "Betway": 3.3,
-        "Betano (UK)": 3.4,
-        "Bet Victor": 3.4,
+        "Betano (UK)": 3.3,
+        "Bet Victor": 3.3,
         "BoyleSports": 3.25,
         "Coral": 3.4,
         "Unibet (UK)": 3.4,
@@ -571,17 +571,17 @@
        "team": "Brighton and Hove Albion",
        "median": 2.3,
        "min": 2.1,
-       "max": 2.38,
+       "max": 2.4,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 2.3,
         "Casumo": 2.25,
-        "Matchbook": 2.38,
-        "Smarkets": 2.38,
+        "Matchbook": 2.4,
+        "Smarkets": 2.4,
         "888sport": 2.25,
-        "LeoVegas": 2.3,
+        "LeoVegas": 2.25,
         "Ladbrokes": 2.3,
-        "Betway": 2.3,
+        "Betway": 2.25,
         "Betano (UK)": 2.1,
         "Bet Victor": 2.1,
         "BoyleSports": 2.3,
@@ -592,7 +592,7 @@
         "Virgin Bet": 2.3,
         "Paddy Power": 2.25,
         "Sky Bet": 2.25,
-        "Betfair": 2.38,
+        "Betfair": 2.4,
         "Betfair Sportsbook": 2.3
        }
       }
@@ -648,7 +648,7 @@
         "Matchbook": 4.0,
         "Smarkets": 4.0,
         "888sport": 3.6,
-        "LeoVegas": 3.85,
+        "LeoVegas": 3.9,
         "Ladbrokes": 3.8,
         "Betway": 3.8,
         "Betano (UK)": 3.8,
@@ -737,7 +737,7 @@
       {
        "outcome": "Draw",
        "team": "Draw",
-       "median": 3.33,
+       "median": 3.4,
        "min": 3.2,
        "max": 3.45,
        "n_books": 20,
@@ -750,8 +750,8 @@
         "LeoVegas": 3.3,
         "Ladbrokes": 3.3,
         "Betway": 3.4,
-        "Betano (UK)": 3.3,
-        "Bet Victor": 3.3,
+        "Betano (UK)": 3.4,
+        "Bet Victor": 3.4,
         "BoyleSports": 3.4,
         "Coral": 3.4,
         "Unibet (UK)": 3.4,
@@ -808,13 +808,13 @@
        "team": "Newcastle United",
        "median": 1.8,
        "min": 1.7,
-       "max": 1.87,
+       "max": 1.88,
        "n_books": 20,
        "by_book": {
         "Betfred (UK)": 1.8,
         "Casumo": 1.75,
-        "Matchbook": 1.87,
-        "Smarkets": 1.86,
+        "Matchbook": 1.88,
+        "Smarkets": 1.88,
         "888sport": 1.75,
         "LeoVegas": 1.8,
         "Ladbrokes": 1.8,
@@ -829,7 +829,7 @@
         "Grosvenor": 1.74,
         "LiveScore Bet": 1.71,
         "Sky Bet": 1.8,
-        "Betfair": 1.87,
+        "Betfair": 1.88,
         "Betfair Sportsbook": 1.8
        }
       },
@@ -994,9 +994,8 @@
    ],
    "table": [],
    "notes": [
-    "FotMob pull failed (https://www.fotmob.com/api/data/leagues: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=47&ccode3=GBR | https://www.fotmob.com/api/leagues: 404 Client Error: Not Found for url: https://www.fotmob.com/api/leagues?id=47&ccode3=GBR).",
-    "Understat pull failed (substring not found).",
-    "No xG for this league: ask Daniel for a footystats screenshot of it.",
+    "Understat pull failed (getLeagueData: Expecting value: line 1 column 1 (char 0) | page: substring not found).",
+    "No automatic xG for this league: ask Daniel for a footystats screenshot of it, and get the table from web search.",
     "No league table pulled."
    ]
   },
@@ -1021,7 +1020,7 @@
         "Virgin Bet": 2.35,
         "Grosvenor": 2.35,
         "LiveScore Bet": 2.33,
-        "LeoVegas": 2.3,
+        "LeoVegas": 2.25,
         "Casumo": 2.25,
         "Smarkets": 2.32,
         "Betfred (UK)": 2.2,
@@ -1037,7 +1036,7 @@
         "Sky Bet": 2.2,
         "Betfair": 2.32,
         "Betfair Sportsbook": 2.25,
-        "Matchbook": 2.32
+        "Matchbook": 2.34
        }
       },
       {
@@ -1052,7 +1051,7 @@
         "Grosvenor": 3.45,
         "LiveScore Bet": 3.4,
         "LeoVegas": 3.55,
-        "Casumo": 3.5,
+        "Casumo": 3.4,
         "Smarkets": 3.65,
         "Betfred (UK)": 3.4,
         "Betway": 3.5,
@@ -1064,7 +1063,7 @@
         "888sport": 3.3,
         "BoyleSports": 3.4,
         "Paddy Power": 3.5,
-        "Sky Bet": 3.6,
+        "Sky Bet": 3.5,
         "Betfair": 3.7,
         "Betfair Sportsbook": 3.6,
         "Matchbook": 3.7
@@ -1133,7 +1132,7 @@
         "888sport": 2.6,
         "BoyleSports": 2.4,
         "Paddy Power": 2.62,
-        "Sky Bet": 2.63,
+        "Sky Bet": 2.6,
         "Betfair": 2.76,
         "Betfair Sportsbook": 2.63,
         "Matchbook": 2.76
@@ -1142,7 +1141,7 @@
       {
        "outcome": "Draw",
        "team": "Draw",
-       "median": 3.45,
+       "median": 3.4,
        "min": 3.3,
        "max": 3.6,
        "n_books": 20,
@@ -1153,7 +1152,7 @@
         "LeoVegas": 3.5,
         "Casumo": 3.4,
         "Smarkets": 3.6,
-        "Betfred (UK)": 3.4,
+        "Betfred (UK)": 3.3,
         "Coral": 3.5,
         "Ladbrokes": 3.5,
         "Unibet (UK)": 3.5,
@@ -1163,7 +1162,7 @@
         "888sport": 3.3,
         "BoyleSports": 3.6,
         "Paddy Power": 3.4,
-        "Sky Bet": 3.5,
+        "Sky Bet": 3.4,
         "Betfair": 3.6,
         "Betfair Sportsbook": 3.4,
         "Matchbook": 3.6
@@ -1234,7 +1233,7 @@
         "Matchbook": 1.23,
         "Paddy Power": 1.17,
         "Betfair": 1.23,
-        "Sky Bet": 1.17,
+        "Sky Bet": 1.2,
         "Betfair Sportsbook": 1.18
        }
       },
@@ -1253,7 +1252,7 @@
         "Casumo": 7.0,
         "Smarkets": 7.8,
         "Betfred (UK)": 6.0,
-        "Unibet (UK)": 6.5,
+        "Unibet (UK)": 7.0,
         "Betway": 7.0,
         "Bet Victor": 6.5,
         "Betano (UK)": 6.5,
@@ -1264,7 +1263,7 @@
         "Matchbook": 7.8,
         "Paddy Power": 7.0,
         "Betfair": 7.8,
-        "Sky Bet": 7.5,
+        "Sky Bet": 7.0,
         "Betfair Sportsbook": 7.0
        }
       },
@@ -1283,7 +1282,7 @@
         "Casumo": 12.0,
         "Smarkets": 15.5,
         "Betfred (UK)": 10.0,
-        "Unibet (UK)": 13.0,
+        "Unibet (UK)": 12.0,
         "Betway": 11.0,
         "Bet Victor": 10.0,
         "Betano (UK)": 10.0,
@@ -1294,7 +1293,7 @@
         "Matchbook": 16.0,
         "Paddy Power": 14.0,
         "Betfair": 16.0,
-        "Sky Bet": 14.0,
+        "Sky Bet": 15.0,
         "Betfair Sportsbook": 15.0
        }
       }
@@ -1349,19 +1348,19 @@
         "Virgin Bet": 3.3,
         "LeoVegas": 3.45,
         "Casumo": 3.4,
-        "Smarkets": 3.55,
+        "Smarkets": 3.5,
         "Betfred (UK)": 3.3,
         "Unibet (UK)": 3.4,
         "Betway": 3.4,
         "Bet Victor": 3.3,
-        "Betano (UK)": 3.3,
+        "Betano (UK)": 3.4,
         "Coral": 3.5,
         "888sport": 3.25,
         "BoyleSports": 3.3,
         "Matchbook": 3.55,
         "Paddy Power": 3.3,
         "Betfair": 3.55,
-        "Sky Bet": 3.4,
+        "Sky Bet": 3.3,
         "Betfair Sportsbook": 3.4
        }
       },
@@ -1370,7 +1369,7 @@
        "team": "Millwall",
        "median": 2.25,
        "min": 2.1,
-       "max": 2.35,
+       "max": 2.36,
        "n_books": 19,
        "by_book": {
         "Grosvenor": 2.33,
@@ -1378,7 +1377,7 @@
         "Virgin Bet": 2.35,
         "LeoVegas": 2.3,
         "Casumo": 2.25,
-        "Smarkets": 2.34,
+        "Smarkets": 2.36,
         "Betfred (UK)": 2.15,
         "Unibet (UK)": 2.3,
         "Betway": 2.2,
@@ -1389,7 +1388,7 @@
         "BoyleSports": 2.15,
         "Matchbook": 2.34,
         "Paddy Power": 2.2,
-        "Betfair": 2.34,
+        "Betfair": 2.36,
         "Sky Bet": 2.2,
         "Betfair Sportsbook": 2.25
        }
@@ -1427,7 +1426,7 @@
         "888sport": 3.7,
         "BoyleSports": 3.5,
         "Paddy Power": 3.75,
-        "Sky Bet": 3.8,
+        "Sky Bet": 3.75,
         "Betfair": 4.0,
         "Betfair Sportsbook": 3.9,
         "Matchbook": 4.0
@@ -1452,12 +1451,12 @@
         "Coral": 3.6,
         "Ladbrokes": 3.6,
         "Unibet (UK)": 3.6,
-        "Smarkets": 3.8,
+        "Smarkets": 3.75,
         "Betway": 3.6,
         "888sport": 3.5,
         "BoyleSports": 3.6,
         "Paddy Power": 3.6,
-        "Sky Bet": 3.75,
+        "Sky Bet": 3.5,
         "Betfair": 3.8,
         "Betfair Sportsbook": 3.6,
         "Matchbook": 3.8
@@ -1468,7 +1467,7 @@
        "team": "Birmingham City",
        "median": 1.91,
        "min": 1.8,
-       "max": 2.02,
+       "max": 2.04,
        "n_books": 20,
        "by_book": {
         "Grosvenor": 1.88,
@@ -1482,15 +1481,15 @@
         "Coral": 1.95,
         "Ladbrokes": 1.91,
         "Unibet (UK)": 1.93,
-        "Smarkets": 2.0,
+        "Smarkets": 2.02,
         "Betway": 1.91,
         "888sport": 1.91,
         "BoyleSports": 1.87,
         "Paddy Power": 1.95,
-        "Sky Bet": 1.91,
-        "Betfair": 2.02,
+        "Sky Bet": 1.95,
+        "Betfair": 2.04,
         "Betfair Sportsbook": 1.95,
-        "Matchbook": 2.02
+        "Matchbook": 2.04
        }
       }
      ]
@@ -1528,7 +1527,7 @@
         "Matchbook": 1.82,
         "Paddy Power": 1.75,
         "Betfair": 1.82,
-        "Sky Bet": 1.73
+        "Sky Bet": 1.75
        }
       },
       {
@@ -1536,7 +1535,7 @@
        "team": "Draw",
        "median": 4.0,
        "min": 3.85,
-       "max": 4.3,
+       "max": 4.4,
        "n_books": 19,
        "by_book": {
         "LiveScore Bet": 3.85,
@@ -1544,7 +1543,7 @@
         "Virgin Bet": 3.9,
         "Casumo": 4.0,
         "LeoVegas": 4.2,
-        "Smarkets": 4.3,
+        "Smarkets": 4.4,
         "Betfred (UK)": 4.0,
         "Unibet (UK)": 4.25,
         "Ladbrokes": 4.2,
@@ -1554,10 +1553,10 @@
         "Betway": 4.2,
         "888sport": 4.0,
         "BoyleSports": 4.0,
-        "Matchbook": 4.3,
+        "Matchbook": 4.4,
         "Paddy Power": 4.0,
         "Betfair": 4.3,
-        "Sky Bet": 4.2
+        "Sky Bet": 4.0
        }
       },
       {
@@ -1649,13 +1648,13 @@
         "Unibet (UK)": 3.9,
         "Betway": 3.8,
         "888sport": 3.6,
-        "Smarkets": 4.0,
+        "Smarkets": 3.95,
         "BoyleSports": 3.75,
-        "Paddy Power": 3.7,
+        "Paddy Power": 3.8,
         "Betfair": 4.0,
-        "Sky Bet": 3.8,
+        "Sky Bet": 3.6,
         "Matchbook": 4.0,
-        "Betfair Sportsbook": 3.75
+        "Betfair Sportsbook": 3.9
        }
       },
       {
@@ -1679,13 +1678,13 @@
         "Unibet (UK)": 4.35,
         "Betway": 4.2,
         "888sport": 4.2,
-        "Smarkets": 4.7,
+        "Smarkets": 4.6,
         "BoyleSports": 4.2,
-        "Paddy Power": 4.5,
+        "Paddy Power": 4.33,
         "Betfair": 4.7,
-        "Sky Bet": 4.33,
+        "Sky Bet": 4.5,
         "Matchbook": 4.7,
-        "Betfair Sportsbook": 4.6
+        "Betfair Sportsbook": 4.5
        }
       }
      ]
@@ -1753,7 +1752,7 @@
         "Matchbook": 3.4,
         "Paddy Power": 3.25,
         "Betfair": 3.4,
-        "Sky Bet": 3.3,
+        "Sky Bet": 3.2,
         "Betfair Sportsbook": 3.3
        }
       },
@@ -1781,10 +1780,10 @@
         "888sport": 2.1,
         "BoyleSports": 2.1,
         "Matchbook": 2.26,
-        "Paddy Power": 2.1,
+        "Paddy Power": 2.15,
         "Betfair": 2.26,
         "Sky Bet": 2.1,
-        "Betfair Sportsbook": 2.15
+        "Betfair Sportsbook": 2.2
        }
       }
      ]
@@ -1799,14 +1798,14 @@
       {
        "outcome": "Home",
        "team": "Stoke City",
-       "median": 2.62,
+       "median": 2.63,
        "min": 2.4,
        "max": 2.8,
        "n_books": 20,
        "by_book": {
-        "Grosvenor": 2.45,
-        "Virgin Bet": 2.48,
-        "LiveScore Bet": 2.45,
+        "Grosvenor": 2.63,
+        "Virgin Bet": 2.65,
+        "LiveScore Bet": 2.63,
         "Casumo": 2.62,
         "LeoVegas": 2.7,
         "Betfred (UK)": 2.5,
@@ -1820,7 +1819,7 @@
         "Smarkets": 2.8,
         "BoyleSports": 2.7,
         "Paddy Power": 2.62,
-        "Betfair": 2.8,
+        "Betfair": 2.78,
         "Betfair Sportsbook": 2.7,
         "Sky Bet": 2.63,
         "Matchbook": 2.8
@@ -1829,7 +1828,7 @@
       {
        "outcome": "Draw",
        "team": "Draw",
-       "median": 3.1,
+       "median": 3.05,
        "min": 2.88,
        "max": 3.2,
        "n_books": 20,
@@ -1852,38 +1851,38 @@
         "Paddy Power": 3.0,
         "Betfair": 3.2,
         "Betfair Sportsbook": 3.1,
-        "Sky Bet": 3.1,
+        "Sky Bet": 3.0,
         "Matchbook": 3.2
        }
       },
       {
        "outcome": "Away",
        "team": "Queens Park Rangers",
-       "median": 2.8,
-       "min": 2.5,
-       "max": 2.98,
+       "median": 2.75,
+       "min": 2.55,
+       "max": 3.0,
        "n_books": 20,
        "by_book": {
-        "Grosvenor": 2.9,
-        "Virgin Bet": 2.9,
-        "LiveScore Bet": 2.88,
+        "Grosvenor": 2.75,
+        "Virgin Bet": 2.7,
+        "LiveScore Bet": 2.7,
         "Casumo": 2.8,
         "LeoVegas": 2.75,
         "Betfred (UK)": 2.75,
-        "Bet Victor": 2.5,
-        "Betano (UK)": 2.5,
+        "Bet Victor": 2.55,
+        "Betano (UK)": 2.55,
         "Coral": 2.8,
         "Ladbrokes": 2.8,
         "Unibet (UK)": 2.75,
         "Betway": 2.8,
         "888sport": 2.75,
-        "Smarkets": 2.98,
+        "Smarkets": 3.0,
         "BoyleSports": 2.7,
         "Paddy Power": 2.8,
-        "Betfair": 2.98,
+        "Betfair": 3.0,
         "Betfair Sportsbook": 2.88,
-        "Sky Bet": 2.8,
-        "Matchbook": 2.98
+        "Sky Bet": 2.75,
+        "Matchbook": 3.0
        }
       }
      ]
@@ -1900,7 +1899,7 @@
        "team": "Wolverhampton Wanderers",
        "median": 1.7,
        "min": 1.61,
-       "max": 1.78,
+       "max": 1.8,
        "n_books": 20,
        "by_book": {
         "LiveScore Bet": 1.77,
@@ -1909,20 +1908,20 @@
         "LeoVegas": 1.73,
         "Casumo": 1.7,
         "Betfred (UK)": 1.7,
-        "Smarkets": 1.78,
+        "Smarkets": 1.8,
         "Bet Victor": 1.61,
         "Betano (UK)": 1.61,
         "Coral": 1.7,
         "Ladbrokes": 1.7,
         "Unibet (UK)": 1.7,
-        "Matchbook": 1.78,
+        "Matchbook": 1.8,
         "Betway": 1.7,
         "888sport": 1.7,
         "BoyleSports": 1.67,
         "Paddy Power": 1.7,
         "Betfair Sportsbook": 1.75,
         "Sky Bet": 1.7,
-        "Betfair": 1.78
+        "Betfair": 1.8
        }
       },
       {
@@ -1936,7 +1935,7 @@
         "LiveScore Bet": 3.75,
         "Grosvenor": 3.8,
         "Virgin Bet": 3.8,
-        "LeoVegas": 4.1,
+        "LeoVegas": 4.0,
         "Casumo": 4.0,
         "Betfred (UK)": 3.75,
         "Smarkets": 4.2,
@@ -1958,9 +1957,9 @@
       {
        "outcome": "Away",
        "team": "Southampton",
-       "median": 4.33,
+       "median": 4.37,
        "min": 3.95,
-       "max": 4.8,
+       "max": 4.6,
        "n_books": 20,
        "by_book": {
         "LiveScore Bet": 3.95,
@@ -1969,20 +1968,20 @@
         "LeoVegas": 4.5,
         "Casumo": 4.33,
         "Betfred (UK)": 4.2,
-        "Smarkets": 4.8,
+        "Smarkets": 4.6,
         "Bet Victor": 4.0,
         "Betano (UK)": 4.0,
         "Coral": 4.5,
         "Ladbrokes": 4.4,
         "Unibet (UK)": 4.5,
-        "Matchbook": 4.8,
+        "Matchbook": 4.6,
         "Betway": 4.2,
         "888sport": 4.2,
         "BoyleSports": 4.2,
         "Paddy Power": 4.4,
         "Betfair Sportsbook": 4.5,
-        "Sky Bet": 4.33,
-        "Betfair": 4.8
+        "Sky Bet": 4.4,
+        "Betfair": 4.6
        }
       }
      ]
@@ -2031,7 +2030,7 @@
        "max": 4.3,
        "n_books": 19,
        "by_book": {
-        "Smarkets": 4.1,
+        "Smarkets": 4.2,
         "Betfred (UK)": 4.0,
         "888sport": 3.9,
         "LeoVegas": 4.1,
@@ -2049,7 +2048,7 @@
         "Paddy Power": 4.0,
         "Matchbook": 4.3,
         "Betfair": 4.3,
-        "Sky Bet": 3.9
+        "Sky Bet": 4.0
        }
       },
       {
@@ -2197,7 +2196,7 @@
       {
        "outcome": "Draw",
        "team": "Draw",
-       "median": 3.83,
+       "median": 3.85,
        "min": 3.6,
        "max": 4.0,
        "n_books": 12,
@@ -2210,9 +2209,9 @@
         "Smarkets": 3.6,
         "Unibet (UK)": 3.9,
         "Betfred (UK)": 3.75,
-        "Betway": 3.8,
+        "Betway": 4.0,
         "Paddy Power": 4.0,
-        "Sky Bet": 3.9,
+        "Sky Bet": 4.0,
         "BoyleSports": 3.8
        }
       },
@@ -2234,7 +2233,7 @@
         "Betfred (UK)": 4.5,
         "Betway": 4.33,
         "Paddy Power": 4.5,
-        "Sky Bet": 4.6,
+        "Sky Bet": 4.75,
         "BoyleSports": 4.2
        }
       }
@@ -2361,7 +2360,7 @@
         "Smarkets": 3.4,
         "Unibet (UK)": 3.75,
         "Betfred (UK)": 3.6,
-        "Sky Bet": 3.6,
+        "Sky Bet": 3.7,
         "Paddy Power": 3.75,
         "Betway": 3.75,
         "BoyleSports": 3.6
@@ -2492,7 +2491,7 @@
         "Betfred (UK)": 3.1,
         "Betway": 3.1,
         "Paddy Power": 3.25,
-        "Sky Bet": 3.2,
+        "Sky Bet": 3.25,
         "BoyleSports": 3.1
        }
       },
@@ -2514,14 +2513,14 @@
         "Betfred (UK)": 3.5,
         "Betway": 3.6,
         "Paddy Power": 3.6,
-        "Sky Bet": 3.5,
+        "Sky Bet": 3.6,
         "BoyleSports": 3.5
        }
       },
       {
        "outcome": "Away",
        "team": "Wolverhampton Wanderers",
-       "median": 2.09,
+       "median": 2.06,
        "min": 2.0,
        "max": 2.14,
        "n_books": 12,
@@ -2536,7 +2535,7 @@
         "Betfred (UK)": 2.05,
         "Betway": 2.05,
         "Paddy Power": 2.1,
-        "Sky Bet": 2.1,
+        "Sky Bet": 2.05,
         "BoyleSports": 2.0
        }
       }
@@ -2599,7 +2598,7 @@
        "team": "Watford",
        "median": 5.8,
        "min": 5.5,
-       "max": 6.0,
+       "max": 6.5,
        "n_books": 12,
        "by_book": {
         "Grosvenor": 5.8,
@@ -2612,7 +2611,7 @@
         "Betfred (UK)": 6.0,
         "Betway": 5.75,
         "Paddy Power": 6.0,
-        "Sky Bet": 6.0,
+        "Sky Bet": 6.5,
         "BoyleSports": 6.0
        }
       }
@@ -2853,7 +2852,7 @@
         "Unibet (UK)": 3.4,
         "Betfred (UK)": 3.2,
         "Betway": 3.4,
-        "Paddy Power": 3.25,
+        "Paddy Power": 3.3,
         "Sky Bet": 3.2,
         "BoyleSports": 3.3
        }
@@ -2875,7 +2874,7 @@
         "Unibet (UK)": 2.38,
         "Betfred (UK)": 2.3,
         "Betway": 2.3,
-        "Paddy Power": 2.38,
+        "Paddy Power": 2.3,
         "Sky Bet": 2.38,
         "BoyleSports": 2.2
        }
@@ -2917,7 +2916,7 @@
        "team": "Draw",
        "median": 4.0,
        "min": 3.75,
-       "max": 4.1,
+       "max": 4.2,
        "n_books": 12,
        "by_book": {
         "LiveScore Bet": 3.75,
@@ -2930,7 +2929,7 @@
         "Betfred (UK)": 4.0,
         "Betway": 4.0,
         "Paddy Power": 4.0,
-        "Sky Bet": 4.0,
+        "Sky Bet": 4.2,
         "BoyleSports": 4.0
        }
       },
@@ -2952,7 +2951,7 @@
         "Betfred (UK)": 4.0,
         "Betway": 4.0,
         "Paddy Power": 4.4,
-        "Sky Bet": 4.33,
+        "Sky Bet": 4.4,
         "BoyleSports": 4.2
        }
       }
@@ -2961,8 +2960,7 @@
    ],
    "table": [],
    "notes": [
-    "FotMob pull failed (https://www.fotmob.com/api/data/leagues: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=48&ccode3=GBR | https://www.fotmob.com/api/leagues: 404 Client Error: Not Found for url: https://www.fotmob.com/api/leagues?id=48&ccode3=GBR).",
-    "No xG for this league: ask Daniel for a footystats screenshot of it.",
+    "No automatic xG for this league: ask Daniel for a footystats screenshot of it, and get the table from web search.",
     "No league table pulled."
    ]
   },
@@ -2998,7 +2996,7 @@
         "Coral": 2.7,
         "Sky Bet": 2.6,
         "Paddy Power": 2.62,
-        "Betfair": 2.8,
+        "Betfair": 2.84,
         "Betway": 2.62,
         "Betfair Sportsbook": 2.7,
         "Betano (UK)": 2.45,
@@ -3009,12 +3007,12 @@
       {
        "outcome": "Draw",
        "team": "Draw",
-       "median": 3.7,
+       "median": 3.65,
        "min": 3.45,
-       "max": 3.95,
+       "max": 3.9,
        "n_books": 20,
        "by_book": {
-        "Smarkets": 3.95,
+        "Smarkets": 3.9,
         "888sport": 3.5,
         "Virgin Bet": 3.45,
         "Betfred (UK)": 3.6,
@@ -3026,25 +3024,25 @@
         "BoyleSports": 3.6,
         "Ladbrokes": 3.8,
         "Coral": 3.8,
-        "Sky Bet": 3.8,
-        "Paddy Power": 3.75,
+        "Sky Bet": 3.5,
+        "Paddy Power": 3.7,
         "Betfair": 3.9,
         "Betway": 3.75,
         "Betfair Sportsbook": 3.7,
         "Betano (UK)": 3.6,
         "Bet Victor": 3.6,
-        "Matchbook": 3.95
+        "Matchbook": 3.9
        }
       },
       {
        "outcome": "Away",
        "team": "Oxford United",
-       "median": 2.35,
+       "median": 2.33,
        "min": 2.15,
        "max": 2.5,
        "n_books": 20,
        "by_book": {
-        "Smarkets": 2.5,
+        "Smarkets": 2.48,
         "888sport": 2.3,
         "Virgin Bet": 2.28,
         "Betfred (UK)": 2.38,
@@ -3056,9 +3054,9 @@
         "BoyleSports": 2.25,
         "Ladbrokes": 2.3,
         "Coral": 2.3,
-        "Sky Bet": 2.38,
-        "Paddy Power": 2.4,
-        "Betfair": 2.5,
+        "Sky Bet": 2.3,
+        "Paddy Power": 2.38,
+        "Betfair": 2.48,
         "Betway": 2.38,
         "Betfair Sportsbook": 2.4,
         "Betano (UK)": 2.15,
@@ -3115,7 +3113,7 @@
         "Casumo": 3.75,
         "Betfred (UK)": 4.0,
         "Paddy Power": 4.0,
-        "Sky Bet": 3.8,
+        "Sky Bet": 4.0,
         "Betfair Sportsbook": 4.2,
         "Betano (UK)": 4.0,
         "Bet Victor": 4.0,
@@ -3140,7 +3138,7 @@
         "Casumo": 3.75,
         "Betfred (UK)": 4.0,
         "Paddy Power": 4.2,
-        "Sky Bet": 3.9,
+        "Sky Bet": 4.0,
         "Betfair Sportsbook": 4.2,
         "Betano (UK)": 3.6,
         "Bet Victor": 3.6,
@@ -3155,8 +3153,7 @@
    ],
    "table": [],
    "notes": [
-    "FotMob pull failed (https://www.fotmob.com/api/data/leagues: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=108&ccode3=GBR | https://www.fotmob.com/api/leagues: 404 Client Error: Not Found for url: https://www.fotmob.com/api/leagues?id=108&ccode3=GBR).",
-    "No xG for this league: ask Daniel for a footystats screenshot of it.",
+    "No automatic xG for this league: ask Daniel for a footystats screenshot of it, and get the table from web search.",
     "No league table pulled."
    ]
   },
@@ -3175,7 +3172,7 @@
        "team": "Walsall",
        "median": 1.55,
        "min": 1.5,
-       "max": 1.61,
+       "max": 1.6,
        "n_books": 20,
        "by_book": {
         "Ladbrokes": 1.57,
@@ -3184,7 +3181,7 @@
         "Coral": 1.57,
         "BoyleSports": 1.5,
         "LeoVegas": 1.55,
-        "Smarkets": 1.6,
+        "Smarkets": 1.59,
         "Betfred (UK)": 1.53,
         "Unibet (UK)": 1.58,
         "Casumo": 1.53,
@@ -3192,9 +3189,9 @@
         "Betano (UK)": 1.5,
         "Paddy Power": 1.53,
         "Sky Bet": 1.53,
-        "Betfair": 1.61,
+        "Betfair": 1.6,
         "Betfair Sportsbook": 1.55,
-        "Matchbook": 1.61,
+        "Matchbook": 1.6,
         "Grosvenor": 1.55,
         "Virgin Bet": 1.6,
         "LiveScore Bet": 1.54
@@ -3221,7 +3218,7 @@
         "Bet Victor": 4.1,
         "Betano (UK)": 4.1,
         "Paddy Power": 4.4,
-        "Sky Bet": 4.5,
+        "Sky Bet": 4.33,
         "Betfair": 4.6,
         "Betfair Sportsbook": 4.5,
         "Matchbook": 4.6,
@@ -3292,11 +3289,11 @@
         "LiveScore Bet": 2.7,
         "Virgin Bet": 2.85,
         "Betway": 2.5,
-        "Betfair": 2.7,
+        "Betfair": 2.72,
         "Betfair Sportsbook": 2.63,
         "Bet Victor": 2.38,
         "Betano (UK)": 2.38,
-        "Matchbook": 2.7
+        "Matchbook": 2.72
        }
       },
       {
@@ -3316,8 +3313,8 @@
         "Unibet (UK)": 3.5,
         "Coral": 3.5,
         "Ladbrokes": 3.5,
-        "Paddy Power": 3.4,
-        "Sky Bet": 3.6,
+        "Paddy Power": 3.5,
+        "Sky Bet": 3.4,
         "Grosvenor": 3.15,
         "LiveScore Bet": 3.15,
         "Virgin Bet": 3.3,
@@ -3334,10 +3331,10 @@
        "team": "Salford City",
        "median": 2.5,
        "min": 2.28,
-       "max": 2.76,
+       "max": 2.74,
        "n_books": 20,
        "by_book": {
-        "Smarkets": 2.7,
+        "Smarkets": 2.68,
         "Betfred (UK)": 2.5,
         "LeoVegas": 2.5,
         "888sport": 2.5,
@@ -3346,17 +3343,17 @@
         "Unibet (UK)": 2.55,
         "Coral": 2.45,
         "Ladbrokes": 2.4,
-        "Paddy Power": 2.62,
+        "Paddy Power": 2.5,
         "Sky Bet": 2.5,
         "Grosvenor": 2.3,
         "LiveScore Bet": 2.28,
         "Virgin Bet": 2.38,
         "Betway": 2.5,
-        "Betfair": 2.76,
-        "Betfair Sportsbook": 2.63,
+        "Betfair": 2.74,
+        "Betfair Sportsbook": 2.55,
         "Bet Victor": 2.38,
         "Betano (UK)": 2.38,
-        "Matchbook": 2.76
+        "Matchbook": 2.74
        }
       }
      ]
@@ -3364,12 +3361,11 @@
    ],
    "table": [],
    "notes": [
-    "FotMob pull failed (https://www.fotmob.com/api/data/leagues: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=109&ccode3=GBR | https://www.fotmob.com/api/leagues: 404 Client Error: Not Found for url: https://www.fotmob.com/api/leagues?id=109&ccode3=GBR).",
-    "No xG for this league: ask Daniel for a footystats screenshot of it.",
+    "No automatic xG for this league: ask Daniel for a footystats screenshot of it, and get the table from web search.",
     "No league table pulled."
    ]
   }
  ],
- "odds_api_requests_remaining": "488",
+ "odds_api_requests_remaining": "484",
  "problems": []
 }
